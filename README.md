@@ -88,3 +88,4 @@ npx serve .
 ## 📄 许可
 
 MIT License —— 可自由使用、修改、分发。
+Git learning practice - Version 2
